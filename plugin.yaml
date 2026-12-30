@@ -1,0 +1,10 @@
+name: vox
+version: 0.7.0
+description: "Offline-first German/English speech synthesis chains"
+# Installed by `hermes plugins enable` into Hermes's managed environment.
+python_dependencies:
+  - "supertonic==1.3.1"
+  - "num2words"
+  - "sherpa-onnx>=1.13.8,<2"
+  - "sherpa-onnx-core>=1.13.8,<2"
+  - "numpy"

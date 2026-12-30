@@ -1,0 +1,224 @@
+{
+ "models": [
+  {
+   "family": "supertonic",
+   "variant": "3",
+   "slot": "supertonic",
+   "languages": [
+    "de",
+    "en"
+   ],
+   "license": "OpenRAIL-M",
+   "license_url": "https://huggingface.co/Supertone/supertonic-3/blob/724fb5abbf5502583fb520898d45929e62f02c0b/LICENSE",
+   "note": "The license restricts how the model may be used.",
+   "revision": "724fb5abbf5502583fb520898d45929e62f02c0b",
+   "base": "https://huggingface.co/Supertone/supertonic-3/resolve/724fb5abbf5502583fb520898d45929e62f02c0b/",
+   "required": [
+    "onnx/duration_predictor.onnx",
+    "onnx/text_encoder.onnx",
+    "onnx/vector_estimator.onnx",
+    "onnx/vocoder.onnx",
+    "onnx/tts.json",
+    "onnx/unicode_indexer.json",
+    "LICENSE",
+    "voice_styles/F1.json",
+    "voice_styles/F2.json",
+    "voice_styles/F3.json",
+    "voice_styles/F4.json",
+    "voice_styles/F5.json",
+    "voice_styles/M1.json",
+    "voice_styles/M2.json",
+    "voice_styles/M3.json",
+    "voice_styles/M4.json",
+    "voice_styles/M5.json"
+   ],
+   "files": [
+    {
+     "path": "onnx/duration_predictor.onnx",
+     "size": 3700147,
+     "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+    },
+    {
+     "path": "onnx/text_encoder.onnx",
+     "size": 36416150,
+     "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+    },
+    {
+     "path": "onnx/vector_estimator.onnx",
+     "size": 256534781,
+     "sha256": "883ac868ea0275ef0e991524dc64f16b3c0376efd7c320af6b53f5b780d7c61c"
+    },
+    {
+     "path": "onnx/vocoder.onnx",
+     "size": 101424195,
+     "sha256": "085de76dd8e8d5836d6ca66826601f615939218f90e519f70ee8a36ed2a4c4ba"
+    },
+    {
+     "path": "onnx/tts.json",
+     "size": 8253,
+     "git": "28575b0793c92607a0f0a292550df9bd17709a79"
+    },
+    {
+     "path": "onnx/unicode_indexer.json",
+     "size": 277676,
+     "git": "3aaf4d33024aff0be455633c24b3636b3a810150"
+    },
+    {
+     "path": "LICENSE",
+     "size": 15007,
+     "git": "1e2cbe6cef94c8cdf3ed1fcebc0f5317ca7ad5a1"
+    },
+    {
+     "path": "voice_styles/F1.json",
+     "size": 292046,
+     "git": "421365f307ed1535d8da16845031d0e9fa3e60c5"
+    },
+    {
+     "path": "voice_styles/F2.json",
+     "size": 292423,
+     "git": "b09a3a433df8a4856d1d7d64736a56ddf37a4ea3"
+    },
+    {
+     "path": "voice_styles/F3.json",
+     "size": 290794,
+     "git": "a366f94c77c4b440404071f1a52bed3ccf83a5ff"
+    },
+    {
+     "path": "voice_styles/F4.json",
+     "size": 291808,
+     "git": "39c78a52795320c6101b7eaf984c0e2352fbdc18"
+    },
+    {
+     "path": "voice_styles/F5.json",
+     "size": 291479,
+     "git": "06983f8816ad00a8eeb7efd37a33d457587e16f8"
+    },
+    {
+     "path": "voice_styles/M1.json",
+     "size": 291748,
+     "git": "bddfff85a7c4c140c11620bd7005d86681dccdac"
+    },
+    {
+     "path": "voice_styles/M2.json",
+     "size": 292055,
+     "git": "602ff6c4d6d48cdb71c37461f7c175d71fe8b34b"
+    },
+    {
+     "path": "voice_styles/M3.json",
+     "size": 290198,
+     "git": "000b60436b77619b933fdc33628ad737595e6794"
+    },
+    {
+     "path": "voice_styles/M4.json",
+     "size": 291522,
+     "git": "aae253ae81185fa06a6469c3f1cdff04ed121ddf"
+    },
+    {
+     "path": "voice_styles/M5.json",
+     "size": 291469,
+     "git": "0536b252698830f8536c077edcb94e1ce4768ab6"
+    }
+   ]
+  },
+  {
+   "family": "piper",
+   "variant": "de_DE-thorsten-medium",
+   "slot": "piper:de",
+   "languages": [
+    "de"
+   ],
+   "license": "CC0-1.0",
+   "license_url": "https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/medium/MODEL_CARD",
+   "note": "The archive includes espeak-ng data (GPL-3.0).",
+   "revision": "sha256:50487d9c95fdf2191f31d2588569381063ba1591dcd4c7d4bdd30f12b2191714",
+   "base": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/",
+   "archive": true,
+   "required": [
+    "tokens.txt",
+    "espeak-ng-data/phontab"
+   ],
+   "files": [
+    {
+     "path": "vits-piper-de_DE-thorsten-medium.tar.bz2",
+     "size": 67214254,
+     "sha256": "50487d9c95fdf2191f31d2588569381063ba1591dcd4c7d4bdd30f12b2191714"
+    }
+   ]
+  },
+  {
+   "family": "piper",
+   "variant": "de_DE-thorsten-medium-int8",
+   "slot": "piper:de",
+   "languages": [
+    "de"
+   ],
+   "license": "CC0-1.0",
+   "license_url": "https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/medium/MODEL_CARD",
+   "note": "The archive includes espeak-ng data (GPL-3.0).",
+   "revision": "sha256:07e240b7b9c1fc9211d5a69512f8cbe11b3286c2ed79c15c076ac6ed427fdf13",
+   "base": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/",
+   "archive": true,
+   "required": [
+    "tokens.txt",
+    "espeak-ng-data/phontab"
+   ],
+   "files": [
+    {
+     "path": "vits-piper-de_DE-thorsten-medium-int8.tar.bz2",
+     "size": 20949833,
+     "sha256": "07e240b7b9c1fc9211d5a69512f8cbe11b3286c2ed79c15c076ac6ed427fdf13"
+    }
+   ]
+  },
+  {
+   "family": "piper",
+   "variant": "en_US-ljspeech-medium",
+   "slot": "piper:en",
+   "languages": [
+    "en"
+   ],
+   "license": "public domain",
+   "license_url": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD",
+   "note": "The archive includes espeak-ng data (GPL-3.0).",
+   "revision": "sha256:3dfb4b759d8be032a4903a9538d128b0fda2a06ab1de6cbc2d93a97e2dd83dba",
+   "base": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/",
+   "archive": true,
+   "required": [
+    "tokens.txt",
+    "espeak-ng-data/phontab"
+   ],
+   "files": [
+    {
+     "path": "vits-piper-en_US-ljspeech-medium.tar.bz2",
+     "size": 67169893,
+     "sha256": "3dfb4b759d8be032a4903a9538d128b0fda2a06ab1de6cbc2d93a97e2dd83dba"
+    }
+   ]
+  },
+  {
+   "family": "piper",
+   "variant": "en_US-ljspeech-medium-int8",
+   "slot": "piper:en",
+   "languages": [
+    "en"
+   ],
+   "license": "public domain",
+   "license_url": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD",
+   "note": "The archive includes espeak-ng data (GPL-3.0).",
+   "revision": "sha256:24dc3bd77dd48c291e52c297878d3437c9492f245d823d7f6a06c4bbb67f4b6b",
+   "base": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/",
+   "archive": true,
+   "required": [
+    "tokens.txt",
+    "espeak-ng-data/phontab"
+   ],
+   "files": [
+    {
+     "path": "vits-piper-en_US-ljspeech-medium-int8.tar.bz2",
+     "size": 21090429,
+     "sha256": "24dc3bd77dd48c291e52c297878d3437c9492f245d823d7f6a06c4bbb67f4b6b"
+    }
+   ]
+  }
+ ]
+}

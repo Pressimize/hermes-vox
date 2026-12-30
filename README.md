@@ -15,13 +15,32 @@ Needs [Hermes Agent](https://github.com/NousResearch/hermes-agent) and, for anyt
 The example uses a German Piper voice on the CPU. `$HERMES_HOME` is the home of the profile; each profile has its
 own copy and settings.
 
+Compatibility checks used Hermes Agent revision `941d3d1c88`. This plugin uses internal
+Hermes APIs. Test new Hermes versions in a separate profile before upgrading.
+Set `HERMES_HOME` to the existing profile directory first. Run the following in a
+POSIX shell script. Review the model license before running the acceptance step.
+
 ```sh
-# in this folder; the target folder must not exist yet and must be called "vox"
-mkdir -p "$HERMES_HOME/plugins" && cp -R . "$HERMES_HOME/plugins/vox"
-hermes -p <profile> plugins enable vox
-hermes -p <profile> vox download piper/de_DE-thorsten-medium                    # shows the license
-hermes -p <profile> vox download piper/de_DE-thorsten-medium --accept-license
-hermes -p <profile> vox activate piper/de_DE-thorsten-medium                    # offline test, then switch
+# Run from a clean source checkout. Use the existing profile directory.
+set -eu
+: "${HERMES_HOME:?Set HERMES_HOME to the absolute path of your Hermes profile}"
+case "$HERMES_HOME" in /*) ;; *) echo "Use an absolute profile path" >&2; exit 1 ;; esac
+test -f "$HERMES_HOME/config.yaml"
+export HERMES_HOME
+dest="$HERMES_HOME/plugins/vox"
+mkdir -p "$HERMES_HOME/plugins"
+mkdir "$dest"  # refuse to overwrite an existing plugin
+cp ./*.py catalog.json plugin.yaml LICENSE NOTICE.md "$dest/"
+cp -R dashboard desktop "$dest/"
+hermes plugins enable vox
+hermes vox download piper/de_DE-thorsten-medium                    # shows the license
+```
+
+After reviewing the license, run these commands only if you accept it. Use the same exported `HERMES_HOME`.
+
+```sh
+hermes vox download piper/de_DE-thorsten-medium --accept-license
+hermes vox activate piper/de_DE-thorsten-medium                    # offline test, then switch
 ```
 
 Then in the profile's `config.yaml` (merge with what is there), and restart a running gateway:
@@ -107,13 +126,13 @@ then restart a running gateway. sherpa-onnx stays below 2.x, which removed espea
 voices. `list` names what is missing.
 
 ```sh
-hermes -p <profile> vox list
-hermes -p <profile> vox download piper/de_DE-thorsten-medium                    # shows the license
-hermes -p <profile> vox download piper/de_DE-thorsten-medium --accept-license
-hermes -p <profile> vox activate piper/de_DE-thorsten-medium                    # offline test, then switch
-hermes -p <profile> vox rollback piper:de                                       # or piper:en, supertonic
-hermes -p <profile> vox verify piper/de_DE-thorsten-medium
-hermes -p <profile> vox bench piper/de_DE-thorsten-medium --language de
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox list
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox download piper/de_DE-thorsten-medium                    # shows the license
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox download piper/de_DE-thorsten-medium --accept-license
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox activate piper/de_DE-thorsten-medium                    # offline test, then switch
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox rollback piper:de                                       # or piper:en, supertonic
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox verify piper/de_DE-thorsten-medium
+hermes -p "${PROFILE:?Set PROFILE to the profile name}" vox bench piper/de_DE-thorsten-medium --language de
 ```
 
 | Model | Download | License |

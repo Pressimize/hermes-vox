@@ -3,7 +3,7 @@
   "label": "Vox",
   "description": "Sprachausgabe: Stufenkette, Stimmen, lokale Modelle, Schlüssel und Tests",
   "icon": "Puzzle",
-  "version": "0.5.0",
+  "version": "0.7.0",
   "tab": { "path": "/vox", "position": "after:skills" },
   "entry": "dist/index.js",
   "css": "dist/style.css",
